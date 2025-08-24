@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\CRUDUsing.NetCoreWebAPI.props" />
+</Project>

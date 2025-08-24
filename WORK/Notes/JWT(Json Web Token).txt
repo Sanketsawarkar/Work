@@ -1,0 +1,118 @@
+JWT(Json Web Token)
+
+ Its a commonly used standard for securely transmitting information between a client(like a web browser or mobile app) and a Server.
+
+JWT is used for User Authenticatin and Authorization
+
+Static web App
+HTTP is a stateless protocol
+= Http Not store data 
+Client -url ->server
+
+
+Dynamic Web App  == State Maintain
+Client -url + Identity->server 
+
+
+  2 Ways to Maintain 
+1.Sessions
+2.JWT
+
+
+**Session 
+
+Client ---- > Login Credentials ---->server  (server create a session)  
+ Client       <----- Session  <-----
+
+after Login req on page 
+
+client ---- URL + Session--->Server
+
+
+Session - DrawBack
+
+In session we can only be use on the server that issued (Created) them
+
+
+JWT
+handle the server traffic use :Load Balancer (it is a middleman between  client and server)
+
+
+Jwt (Advantage)
+jwt interact with multiple server
+
+
+How Jwt Works
+
+after user login
+jwt convert that data into json
+and add jWT Token in that data
+
+
+next log in time pass the token + data (info)
+
+Authentication
+
+Client --> Authenticate --> server
+client <-- Data + Jwt Token <-- server
+
+client -->Req (jwt Token + Data) --.>Api
+
+ 
+
+How Does Jwt Look Like
+
+cfjkvvsvdgsdhjmscvensefwuivewiv
+
+ 
+**Structure Of JWT **
+
+Encoded String - Base64 Encoding
+
+         
+ Data -- Encoding --> Encoded String
+Sanket  -- Base64 Encoding  --> dndydHFRJkjf
+
+
+ Encoded String -- Decoding --> Data
+dndydHFRJkjf --- Base64 Decoding --> Sanket
+
+
+
+Structure 
+
+ Encoding String    Layer
+
+1. Header     --    Top
+2. Payload    --    Center
+3. Signature  --    Bottom
+
+that all 3 separated By .
+
+
+1. Header = >  Algorithm & Token Type 
+ =>
+ decode 
+{  "alg"  : "HS256",
+   "type" : JWT
+}
+
+
+HS256 => algorithm is used to verify the signature and how we can sign tokan .
+
+2. PayLoad => Data =>  decode (ex id, name, exp time )
+
+3. Signature => 
+ex 
+HS256(
+base64UrlEncode(header) + " ."+
+base64UrlEncode(PayLoad)
+your-256-bit-secret
+) 
+
+
+
+
+
+
+

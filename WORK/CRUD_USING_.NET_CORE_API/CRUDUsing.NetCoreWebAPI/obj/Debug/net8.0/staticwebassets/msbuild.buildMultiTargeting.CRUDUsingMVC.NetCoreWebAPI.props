@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CRUDUsingMVC.NetCoreWebAPI.props" />
+</Project>

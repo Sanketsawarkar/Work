@@ -1,0 +1,15 @@
+D:\WORK\MyApplication\bin\Debug\net8.0\MyApplication.deps.json
+D:\WORK\MyApplication\bin\Debug\net8.0\MyApplication.dll
+D:\WORK\MyApplication\bin\Debug\net8.0\MyApplication.pdb
+D:\WORK\MyApplication\bin\Debug\net8.0\MyApp.Core.dll
+D:\WORK\MyApplication\bin\Debug\net8.0\MyApp.Core.pdb
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.csproj.AssemblyReference.cache
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.AssemblyInfoInputs.cache
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.AssemblyInfo.cs
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.csproj.CoreCompileInputs.cache
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplic.664D18F6.Up2Date
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.dll
+D:\WORK\MyApplication\obj\Debug\net8.0\refint\MyApplication.dll
+D:\WORK\MyApplication\obj\Debug\net8.0\MyApplication.pdb
+D:\WORK\MyApplication\obj\Debug\net8.0\ref\MyApplication.dll

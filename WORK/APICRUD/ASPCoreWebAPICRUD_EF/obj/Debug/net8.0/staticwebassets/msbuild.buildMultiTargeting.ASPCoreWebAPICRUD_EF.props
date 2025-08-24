@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ASPCoreWebAPICRUD_EF.props" />
+</Project>

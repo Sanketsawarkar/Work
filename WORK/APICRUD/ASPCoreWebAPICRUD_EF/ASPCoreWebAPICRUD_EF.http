@@ -1,0 +1,6 @@
+@ASPCoreWebAPICRUD_EF_HostAddress = http://localhost:5042
+
+GET {{ASPCoreWebAPICRUD_EF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
